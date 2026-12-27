@@ -1,0 +1,4 @@
+* text=auto
+*.pth binary
+*.h5 binary
+*.png binary
