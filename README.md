@@ -4,6 +4,8 @@
 
 ### Topological Structure-Aware Vision Transformer for Fine-Grained Plant Disease Classification
 
+**Subham Divakar** · **Dr. Rojalina Priyadarshini**
+
 ## 🏆 Accepted at RAIT 2027
 
 **7th International Conference on Recent Advances in Information Technology**<br>
@@ -13,6 +15,7 @@ March 12-13, 2027 · Technical sponsor: IEEE · 35% acceptance rate from 550+ su
 [![RAIT 2027](https://img.shields.io/badge/RAIT%202027-Accepted-8b1e1e)](https://people.iitism.ac.in/~rait/)
 ![Venue](https://img.shields.io/badge/IIT%20(ISM)-Dhanbad-1f3a5f)
 ![Keras 3](https://img.shields.io/badge/Keras-3-d00000)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2e7d32)](LICENSE)
 
 </div>
 
@@ -155,4 +158,24 @@ tests/       parity with the PyTorch model, parameter counts, ablation
 
 ## Citation
 
-Citation details will be added when the proceedings are published.
+If you use this work, please cite:
+
+```bibtex
+@inproceedings{divakar2027toposavit,
+  title     = {{TopoSA-ViT}: Topological Structure-Aware Vision Transformer for
+               Fine-Grained Plant Disease Classification},
+  author    = {Divakar, Subham and Priyadarshini, Rojalina},
+  booktitle = {7th International Conference on Recent Advances in Information
+               Technology (RAIT)},
+  address   = {Dhanbad, India},
+  year      = {2027},
+  note      = {Accepted, to appear}
+}
+```
+
+Page numbers and a DOI will be added when the proceedings are published.
+
+## License
+
+The code and weights are released under the [MIT License](LICENSE). The PlantVillage
+dataset is not included and has its own terms.
