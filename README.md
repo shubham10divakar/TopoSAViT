@@ -15,6 +15,7 @@ March 12-13, 2027 · Technical sponsor: IEEE · 35% acceptance rate from 550+ su
 [![RAIT 2027](https://img.shields.io/badge/RAIT%202027-Accepted-8b1e1e)](https://people.iitism.ac.in/~rait/)
 ![Venue](https://img.shields.io/badge/IIT%20(ISM)-Dhanbad-1f3a5f)
 ![Keras 3](https://img.shields.io/badge/Keras-3-d00000)
+[![Kaggle notebook](https://img.shields.io/badge/Kaggle-Notebook-20beff)](https://www.kaggle.com/code/shubhamdivakar/toposavit-rait-2027)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2e7d32)](LICENSE)
 
 </div>
@@ -59,6 +60,7 @@ and averages 0.141 over all heads after training, with the largest values in the
 
 - The results were produced by the original **PyTorch** notebook,
   [`notebooks/toposavit-rait-2027.ipynb`](notebooks/toposavit-rait-2027.ipynb), on a Kaggle T4 GPU.
+  It is also [on Kaggle](https://www.kaggle.com/code/shubhamdivakar/toposavit-rait-2027).
 - The Keras weights are **converted from that checkpoint**, not retrained. On random inputs
   the two models' logits differ by less than 0.001, and `tests/` checks this.
 - The dataset is not included, so the Keras model has not been re-scored on PlantVillage
